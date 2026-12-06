@@ -5,7 +5,7 @@
 % https://www.latex-project.org/lppl/lppl-1-3c.txt
 % Maintenance status: maintained. Current maintainer: shx2005.
 % The Work consists of main.tex and README.md. See LICENSE.
-% 初次使用：在下方“填写简历”处修改内容。示例人物、单位与项目均为虚构。
+% 初次使用：在下方“填写简历”处修改内容。姓名、个人经历及项目内容均为示例。
 \documentclass[a4paper,10pt]{article}
 \usepackage[left=15mm,right=15mm,top=18mm,bottom=17mm]{geometry}
 \usepackage{xeCJK,graphicx,tabularx,enumitem,etoolbox}
@@ -58,14 +58,14 @@
 \hypersetup{pdfauthor={\cvname},pdftitle={\cvname{}的简历}}
 \begin{document}
 \fontsize{10}{14}\selectfont
-% 无校徽时保留 []{}。使用一个：\cvheader[school.png]{}
+% 默认使用随包提供的四川大学校徽；隐藏校徽可写作 \cvheader[]{}。更换示例：\cvheader[school.png]{}
 % 使用两个：\cvheader[school-a.png]{school-b.png}；先把图片上传至项目。
-\cvheader[]{}{\cvname}{%
+\cvheader[assets/scu-emblem.png]{}{\cvname}{%
   \href{mailto:student@example.com}{student@example.com}\quad |\quad
   1XX XXXX XXXX\quad |\quad \href{https://example.org/}{example.org}}
 
 \cvsection{教育背景}
-\cventry{示例大学}{计算机学院}{2025.09 -- 至今}
+\cventry{四川大学}{计算机学院}{2025.09 -- 至今}
 \cvdetail{计算机科学与技术\enspace ·\enspace 硕士研究生}
 \cventry{示例理工大学}{信息工程学院}{2021.09 -- 2025.06}
 \cvdetail{软件工程\enspace ·\enspace 工学学士}
