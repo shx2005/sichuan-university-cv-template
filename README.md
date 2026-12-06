@@ -1,12 +1,16 @@
-# 中文学术与实习简历模板
+# 四川大学中文简历模板（Sichuan University Chinese CV Template）
 
-一份为四川大学同学制作的 A4 中文简历模板，适用于科研申请、实习和校招。页首默认显示四川大学校徽。默认示例为一页，按教育背景、工作经历、代表作品和技术技能组织。公司与学校名称靠左、日期靠右，英文作品标题可以直接链接原文。示例人物、经历和成果均为虚构，请替换为自己的信息。
+川大学生制作的非官方中文简历模板，适用于科研申请、实习和校招。默认示例为一页 A4，页首配有四川大学校徽，包含教育背景、工作经历、代表作品和技术技能四个栏目。示例人物和经历均为虚构，替换为自己的内容即可使用。
+
+An unofficial, one-page Chinese CV template for Sichuan University students. Edit the sample entries in `main.tex` and compile with XeLaTeX, or open the template directly in Overleaf.
 
 **[在 Overleaf 中打开并创建自己的副本](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fgithub.com%2Fshx2005%2Fchinese-academic-cv-template%2Freleases%2Flatest%2Fdownload%2Fchinese-academic-cv-template.zip&engine=xelatex)** · [查看示例 PDF](https://github.com/shx2005/chinese-academic-cv-template/blob/main/preview.pdf) · [下载可上传的 ZIP](https://github.com/shx2005/chinese-academic-cv-template/releases/latest/download/chinese-academic-cv-template.zip)
 
 ![模板的单页示例](https://raw.githubusercontent.com/shx2005/chinese-academic-cv-template/main/preview.png)
 
 ## 开始填写
+
+如果希望在 GitHub 上维护自己的简历，点击仓库顶部 **Use this template → Create a new repository**。填写真实联系方式时，可将自己的副本设为 **Private**。
 
 1. 点击上面的 Overleaf 链接，登录后在自己的项目中编辑。也可以在 Overleaf 首页选择 **New Project → Upload Project**，上传发布包。
 2. 主文件是 `main.tex`。在 **Settings → Compiler** 中选择 **XeLaTeX**，点击 **Recompile**。一键入口已指定 XeLaTeX。
