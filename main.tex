@@ -1,0 +1,108 @@
+% !TeX program = xelatex
+% 中文学术与实习简历 | A4 | XeLaTeX
+% Copyright 2026 shx2005. SPDX-License-Identifier: LPPL-1.3c
+% Distributed under the LaTeX Project Public License, version 1.3c.
+% https://www.latex-project.org/lppl/lppl-1-3c.txt
+% Maintenance status: maintained. Current maintainer: shx2005.
+% The Work consists of main.tex and README.md. See LICENSE.
+% 初次使用：在下方“填写简历”处修改内容。示例人物、单位与项目均为虚构。
+\documentclass[a4paper,10pt]{article}
+\usepackage[left=15mm,right=15mm,top=18mm,bottom=17mm]{geometry}
+\usepackage{xeCJK,graphicx,tabularx,enumitem,etoolbox}
+\usepackage[hidelinks,unicode]{hyperref}
+% Fandol 随 Overleaf 的 TeX Live 提供，无需上传中文字体。
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,BoldItalicFont=FandolSong-Bold.otf]
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\urlstyle{same}
+\raggedbottom
+\setlist[itemize]{leftmargin=1.45em,labelsep=.55em,topsep=3pt,itemsep=2.5pt,parsep=0pt,partopsep=0pt}
+
+% ---------- 排版 ----------
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{14pt}{\large\bfseries #1\par}\nobreak\vspace{2pt}%
+  \hrule height .4pt\nobreak\vspace{6pt}}
+% 可选图片路径为空时，文字自动靠左。图片按原比例缩放。
+\newcommand{\cvlogo}[2]{\ifstrempty{#1}{}{%
+  \raisebox{-.38\height}{\includegraphics[width=#2,height=#2,keepaspectratio]{#1}}\hspace{.65em}}}
+% 姓名与联系方式。可选参数为校徽文件名；可在第二个校徽变量中再填一个。
+\newcommand{\cvheader}[4][]{%
+  \par\noindent\begin{tabularx}{\linewidth}{@{}l@{}X@{}}
+  \cvlogo{#1}{14mm}\cvlogo{#2}{14mm} &
+  \begin{minipage}[c]{\linewidth}
+  {\fontsize{18}{22}\selectfont\bfseries #3}\par\vspace{3pt}
+  {\small #4\par}
+  \end{minipage}\end{tabularx}\par}
+% [标志]、单位/作品、学院/团队、日期。长标题在左栏换行，日期靠右。
+\newcommand{\cventry}[4][]{%
+  \par\addvspace{10pt}\noindent
+  \begin{tabularx}{\linewidth}{@{}l@{}>{\raggedright\arraybackslash}X@{\hspace{8pt}}r@{}}
+    \cvlogo{#1}{6mm} &
+    {\fontsize{11}{14}\selectfont\bfseries #2}%
+    \ifstrempty{#3}{}{\hspace{.6em}{\small #3}} &
+    {\small\itshape #4}
+  \end{tabularx}\par\nobreak\vspace{2pt}}
+\newcommand{\cvdetail}[1]{{\small #1\par}}
+\newcommand{\cvpaper}[5]{%
+  \cventry{\ifstrempty{#1}{#2}{\href{#1}{#2}}}{}{#3}%
+  \begingroup\leftskip=.55em\rightskip=2.6em
+  {\small\itshape #4\par}\nobreak\vspace{4pt}
+  {\fontsize{10}{14.5}\selectfont #5\par}\endgroup}
+\newcommand{\cvskill}[2]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}p{8.4em}@{\hspace{.6em}}X@{}}
+  \textbf{#1} & #2\end{tabularx}\par}
+
+% ==================== 填写简历 ====================
+\newcommand{\cvname}{林知远}
+\hypersetup{pdfauthor={\cvname},pdftitle={\cvname{}的简历}}
+\begin{document}
+\fontsize{10}{14}\selectfont
+% 无校徽时保留 []{}。使用一个：\cvheader[school.png]{}
+% 使用两个：\cvheader[school-a.png]{school-b.png}；先把图片上传至项目。
+\cvheader[]{}{\cvname}{%
+  \href{mailto:student@example.com}{student@example.com}\quad |\quad
+  1XX XXXX XXXX\quad |\quad \href{https://example.org/}{example.org}}
+
+\cvsection{教育背景}
+\cventry{示例大学}{计算机学院}{2025.09 -- 至今}
+\cvdetail{计算机科学与技术\enspace ·\enspace 硕士研究生}
+\cventry{示例理工大学}{信息工程学院}{2021.09 -- 2025.06}
+\cvdetail{软件工程\enspace ·\enspace 工学学士}
+
+\cvsection{工作经历}
+% 如果要加入单位标志，可写作 \cventry[company.png]{单位}{团队}{日期}。
+\cventry{示例科技有限公司}{搜索与推荐组}{2025.07 -- 2025.09}
+\cvdetail{算法实习生}
+\begin{itemize}
+  \item 为技术文档检索构建同义词表，整理产品简称、旧名称及常见拼写变体。
+  \item 对比关键词检索与向量检索，抽查排序结果，将检索失败案例归为术语歧义、版本差异和内容缺失三类。
+  \item 编写回归评测脚本，按问题类型输出示例，供团队复查索引更新后的变化。
+\end{itemize}
+\cventry{示例大学}{自然语言处理实验室}{2024.03 -- 2025.05}
+\cvdetail{科研助理}
+\begin{itemize}
+  \item 参与构建中文短文本标注集，维护标注指南，并记录容易引发分歧的样例。
+  \item 复现文本分类基线，按类别比较混淆情况，将分析结果整理为实验报告。
+\end{itemize}
+
+\cvsection{代表作品}
+% 参数：链接、英文或中文题名、时间、发表信息/署名、中文介绍。
+% 没有公开链接时，第一个参数写 {}。下列 URL 及项目均为演示。
+\cvpaper{https://example.org/retrieval}{Finding the Right Passage: Evaluating Terminology in Technical Search}
+  {2025.07 -- 2025.09}{实习项目 · 项目报告 · \textbf{林知远}、陈安}
+  {针对同一术语在不同产品版本中含义变化的问题，构建覆盖简称、旧名称和歧义词的检索样例。逐条比对人工标注段落与检索结果，定位索引缺失和排序错误，并用典型案例说明两类问题应如何分别修复。交付可重复运行的评测脚本，便于比较新索引上线前后的结果。}
+
+\cvpaper{https://example.org/annotation}{When Annotators Disagree: A Case Study in Short Text Classification}
+  {2024.09 -- 2025.05}{毕业设计 · \textbf{林知远}}
+  {围绕短文本分类中的模糊样例，对照标注者的判定依据，区分标签定义重叠与文本信息不足两种情况。将分歧样例写入标注指南，比较修订前后的判定差异，并整理仍需人工复核的边界案例。用同一组测试样例检验指南的改动是否解决了最初的歧义。}
+
+\cvpaper{}{面向实验复现的轻量级评测工具}
+  {2024.03 -- 2024.08}{课程项目 · \textbf{林知远}、周宁}
+  {将数据划分、参数配置和评测指标写入同一份实验记录，支持按版本对照输出。为小组成员提供可复用的命令和失败样例清单，方便从单个预测结果追溯到具体输入与配置。报告按错误类型索引，读者可直接查看差异样例，无需重复运行整套实验。}
+
+\cvsection{技术技能}
+\cvskill{编程与语言}{Python、C++\qquad 中文（母语）、英语（可进行技术交流）}
+\cvskill{模型训练与推理}{PyTorch（深度学习）、Transformers（模型训练与推理）}
+\cvskill{数据处理与工具}{SQL、Pandas、Git、Linux}
+\end{document}
