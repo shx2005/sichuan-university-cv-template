@@ -4,9 +4,9 @@
 
 An unofficial, one-page Chinese CV template for Sichuan University students. Edit the sample entries in `main.tex` and compile with XeLaTeX, or open the template directly in Overleaf.
 
-**[在 Overleaf 中打开并创建自己的副本](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fgithub.com%2Fshx2005%2Fchinese-academic-cv-template%2Freleases%2Flatest%2Fdownload%2Fchinese-academic-cv-template.zip&engine=xelatex)** · [查看示例 PDF](https://github.com/shx2005/chinese-academic-cv-template/blob/main/preview.pdf) · [下载可上传的 ZIP](https://github.com/shx2005/chinese-academic-cv-template/releases/latest/download/chinese-academic-cv-template.zip)
+**[在 Overleaf 中打开并创建自己的副本](https://www.overleaf.com/docs?snip_uri=https%3A%2F%2Fgithub.com%2Fshx2005%2Fsichuan-university-cv-template%2Freleases%2Flatest%2Fdownload%2Fchinese-academic-cv-template.zip&engine=xelatex)** · [查看示例 PDF](https://github.com/shx2005/sichuan-university-cv-template/blob/main/preview.pdf) · [下载可上传的 ZIP](https://github.com/shx2005/sichuan-university-cv-template/releases/latest/download/chinese-academic-cv-template.zip)
 
-![模板的单页示例](https://raw.githubusercontent.com/shx2005/chinese-academic-cv-template/main/preview.png)
+![模板的单页示例](https://raw.githubusercontent.com/shx2005/sichuan-university-cv-template/main/preview.png)
 
 ## 开始填写
 
